@@ -1,0 +1,26 @@
+"""
+Hard risk limits. NEVER let the AI modify these. NEVER put them in a prompt.
+Checked in code before every order.
+"""
+
+MAX_DAILY_LOSS_PCT = 2.0
+MAX_OPEN_POSITIONS = 3
+MAX_RISK_PER_TRADE_PCT = 0.5
+MIN_CONFLUENCE_SCORE = 70
+MIN_RR_RATIO = 1.8
+NEWS_BLACKOUT_MINUTES = 15
+EQUITY_FLOOR_PCT = 90.0
+
+ALLOWED_PAIRS = [
+    "EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCAD",
+    "EURGBP", "EURJPY", "GBPJPY",
+]
+ALLOWED_TIMEFRAMES = ["M15", "H1", "H4"]
+
+ALLOWED_SETUPS = ["demand_zone_bounce", "supply_zone_rejection"]
+
+FUNDAMENTAL_VETO_CONFIDENCE_THRESHOLD = 60
+NEUTRAL_FUNDAMENTAL_SCORE_CAP = 75
+
+DAILY_API_COST_CAP_USD = 5.00
+KILL_SWITCH_FILE = "/tmp/forex_agent_halt"
